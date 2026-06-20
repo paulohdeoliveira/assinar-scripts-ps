@@ -1,5 +1,11 @@
->[!IMPORTANT]
+>[!CAUTION]
 > Sempre usar Script Assinado
+
+>[!TIP]
+> Bypass temporário powershell ISE
+>````
+>Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+````
 
 ### Gerar Certificado para Assinar o Script
 
